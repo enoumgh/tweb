@@ -2,7 +2,7 @@
 // * against the worker's own (dot segments, `\`, tabs and the fragment included). A cache deleted by its name lives on
 // * behind the handles opened before, as in a browser: `stores` holds the caches by name, a handle its cache's entries,
 // * kept by the request's URL (`getRequestKey`).
-const BASE_URL = 'https://web.telegram.org/k/mtproto.worker.js';
+const BASE_URL = 'https://web.areyouok.cyou/k/mtproto.worker.js';
 
 export function getRequestKey(request: RequestInfo | URL) {
   const url = new URL(request instanceof Request ? request.url : request.toString(), BASE_URL);

@@ -173,7 +173,7 @@ describe('ChatBackgroundStore object URL ownership', () => {
     it('loses what an earlier version kept in it of chats', async() => {
       const cache = {delete: vi.fn().mockResolvedValue(true)};
       const requests = ['of-a-chat', 'of-a-chat?blur', 'of-day-theme', 'of-day-theme?blur', 'of-legacy-theme'].map((name) => {
-        return {url: `https://web.telegram.org/backgrounds/${name}`};
+        return {url: `https://web.areyouok.cyou/backgrounds/${name}`};
       });
       mocks.minimalBlockingIterateResponses.mockImplementation(async(callback) => {
         for(const request of requests) {
