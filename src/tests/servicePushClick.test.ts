@@ -36,7 +36,7 @@ vi.mock('@lib/files/idb', () => ({
 
 import {onPing} from '@lib/serviceWorker/push';
 
-const APP_URL = 'https://web.telegram.org/k/';
+const APP_URL = 'https://web.areyouok.cyou/k/';
 const tab = (pdf?: boolean) => ({focus: vi.fn(), url: APP_URL + (pdf ? '?pdf=1#token' : '')});
 
 const click = (data: any) => {
@@ -148,7 +148,7 @@ describe('a notification click', () => {
     await onPing({
       localNotifications: true,
       accounts: {1: 100, 2: 200},
-      settings: {baseUrl: 'https://web.telegram.org/k/?account=2'}
+      settings: {baseUrl: 'https://web.areyouok.cyou/k/?account=2'}
     } as any);
     const openedOn = () => new URL(openWindow.mock.lastCall[0]).searchParams.get('account');
 

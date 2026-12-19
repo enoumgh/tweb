@@ -2,7 +2,7 @@
 
 import type {ActiveAccountNumber} from '@lib/accounts/types';
 
-const MAIN_DOMAINS = ['web.telegram.org', 'webk.telegram.org'];
+const MAIN_DOMAINS = ['web.areyouok.cyou', 'webk.telegram.org'];
 
 export function isMainDomain(hostname = location.hostname) {
   return MAIN_DOMAINS.includes(hostname);
