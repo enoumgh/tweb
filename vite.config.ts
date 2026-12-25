@@ -66,8 +66,8 @@ const handlebarsPlugin = handlebars({
   context: {
     title: 'Telegram Web',
     description: 'Telegram is a cloud-based mobile and desktop messaging app with a focus on security and speed.',
-    url: 'https://web.telegram.org/k/',
-    origin: 'https://web.telegram.org/'
+    url: 'https://web.areyouok.cyou/k/',
+    origin: 'https://web.areyouok.cyou/'
   }
 });
 
@@ -75,7 +75,7 @@ const USE_SSL = false;
 const USE_SIGNED_CERTS = USE_SSL && true;
 const USE_SELF_SIGNED_CERTS = USE_SSL && false;
 
-const host = USE_SSL ? 'web.telegram.org' : 'localhost';
+const host = USE_SSL ? 'web.areyouok.cyou' : 'localhost';
 
 // HTTP/2 for `pnpm start`: dev modules are one request each, and http/1.1's per-origin connection cap serialises them into a waterfall.
 // Needs mkcert, not a self-signed cert (tweb's ServiceWorker refuses to register on an untrusted one): mkcert -install && (cd certs && mkcert localhost).

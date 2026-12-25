@@ -309,7 +309,7 @@ describe('boot snapshot: when the reader shows it', () => {
       {storage: stored(), url: 'http://localhost/?rtl=1'},
       {storage: {...stored(), [BOOT_THEME_KEY]: JSON.stringify({system: true, light: {background: '#ffffff'}, dark: {background: '#181818'}})}},
       {storage: {...stored(), [BOOT_THEME_KEY]: JSON.stringify({scheme: 'dark', dark: {background: '#0e1621'}})}},
-      {storage: stored(), url: 'https://web.telegram.org/k/', referrer: 'https://t.me/durov'},
+      {storage: stored(), url: 'https://web.areyouok.cyou/k/', referrer: 'https://t.me/durov'},
       {storage: stored(), session: {[EXPECTED_ACCOUNT_KEY]: '1:43'}},
       {storage: stored({mobile: true}), url: 'http://localhost/#@durov'},
       {storage: stored(), kept: false},

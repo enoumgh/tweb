@@ -57,7 +57,7 @@ const CAROL = 3000;
 const OWN = 4000;
 const SLOT = 2 as ActiveAccountNumber;
 const SLOT_URL = (() => {
-  const url = new URL('https://web.telegram.org/k/');
+  const url = new URL('https://web.areyouok.cyou/k/');
   setURLAccount(url, SLOT);
   return url.href;
 })();

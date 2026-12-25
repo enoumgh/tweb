@@ -88,7 +88,7 @@ describe('experimental flags', () => {
   test('a worker gets the kept flags in its URL, but not the ones only the page reads', async() => {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(['debug', 'logs', 'rtl', 'noObjectUrlRevoke']));
     const {workerProxy} = await loadFresh();
-    const url = workerProxy.makeWorkerURL('https://web.telegram.org/k/worker.js');
+    const url = workerProxy.makeWorkerURL('https://web.areyouok.cyou/k/worker.js');
     expect(url.searchParams.get('debug')).toBe('1');
     expect(url.searchParams.get('noObjectUrlRevoke')).toBe('1');
     expect(url.searchParams.has('logs')).toBe(false);
@@ -100,7 +100,7 @@ describe('experimental flags', () => {
     history.replaceState(null, '', '/k/?rtl=1&memoryWatch=1&spoiler2=1&noOpusDred=1&logs=1&noPfs=1');
     try {
       const {workerProxy} = await loadFresh();
-      const url = workerProxy.makeWorkerURL('https://web.telegram.org/k/worker.js');
+      const url = workerProxy.makeWorkerURL('https://web.areyouok.cyou/k/worker.js');
       expect(url.searchParams.get('noPfs')).toBe('1');
       expect(url.searchParams.get('logs')).toBe('1');
       expect(['rtl', 'memoryWatch', 'spoiler2', 'noOpusDred'].filter((flag) => url.searchParams.has(flag))).toEqual([]);
