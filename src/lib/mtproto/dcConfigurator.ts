@@ -39,7 +39,7 @@ export function getTelegramConnectionSuffix(connectionType: ConnectionType) {
   return connectionType === 'client' ? '' : '-1';
 }
 
-// A dcId can arrive from the service worker's `stream/` route, i.e. from a URL any page can craft: interpolated unchecked it turns the endpoint into an attacker-chosen host (`1.evil.com/` -> wss://kws1.evil.com/-1.web.telegram.org/apiws). Telegram has exactly five DCs, so validate before the value reaches a URL or a storage key
+// A dcId can arrive from the service worker's `stream/` route, i.e. from a URL any page can craft: interpolated unchecked it turns the endpoint into an attacker-chosen host (`1.evil.com/` -> wss://kws1.evil.com/-1.web.areyouok.cyou/apiws). Telegram has exactly five DCs, so validate before the value reaches a URL or a storage key
 export function assertValidDcId(dcId: DcId): DcId {
   if(!isValidDcId(dcId)) {
     throw new Error('[MT] invalid dcId: ' + dcId);
@@ -58,7 +58,7 @@ export function constructTelegramWebSocketUrl(_dcId: DcId, connectionType: Conne
   const path = connectionType !== 'client' ? 'apiws' + TEST_SUFFIX + (premium ? PREMIUM_SUFFIX : '') : ('apiws' + TEST_SUFFIX);
   const chosenServer = SOCKET_ORIGIN ?
     `${SOCKET_ORIGIN}/${dcId}${suffix}/${path}` :
-    `wss://${App.suffix.toLowerCase()}ws${dcId}${suffix}.web.telegram.org/${path}`;
+    `wss://${App.suffix.toLowerCase()}ws${dcId}${suffix}.web.areyouok.cyou/${path}`;
 
   return chosenServer;
 }
@@ -117,7 +117,7 @@ export class DcConfigurator {
       chosenServer = `${TRANSPORT_ORIGIN}/${dcId}${suffix}/${path}`;
     } else if(Modes.ssl || !Modes.http) {
       const subdomain = this.sslSubdomains[dcId - 1] + suffix;
-      chosenServer = 'https://' + subdomain + '.web.telegram.org/' + path;
+      chosenServer = 'https://' + subdomain + '.web.areyouok.cyou/' + path;
     } else {
       for(const dcOption of this.dcOptions) {
         if(dcOption.id === dcId) {

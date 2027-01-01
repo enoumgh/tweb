@@ -1,6 +1,6 @@
 import {vi} from 'vitest';
 
-export const APP_URL = 'https://web.telegram.org/k/';
+export const APP_URL = 'https://web.areyouok.cyou/k/';
 
 /** A push as the browser hands it to the service worker with `windows` open. `handled` is what the worker holds the event by */
 export function deliverPush(payload: unknown, windows: any[] = []) {

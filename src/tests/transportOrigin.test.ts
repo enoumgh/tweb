@@ -19,10 +19,10 @@ async function setup(origin?: string) {
 }
 
 const TELEGRAM = [
-  'wss://kws2.web.telegram.org/apiws',
-  'wss://kws4-1.web.telegram.org/apiws_premium',
-  'https://venus.web.telegram.org/apiw1',
-  'https://flora-1.web.telegram.org/apiw1'
+  'wss://kws2.web.areyouok.cyou/apiws',
+  'wss://kws4-1.web.areyouok.cyou/apiws_premium',
+  'https://venus.web.areyouok.cyou/apiw1',
+  'https://flora-1.web.areyouok.cyou/apiw1'
 ];
 
 const RELAY = [

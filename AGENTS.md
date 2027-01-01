@@ -6,7 +6,7 @@ file — edit `AGENTS.md`, never `CLAUDE.md`.
 
 ## Project Overview & Tech Stack
 
-**tweb** is a full-featured Telegram web client (https://web.telegram.org/k/)
+**tweb** is a full-featured Telegram web client (https://web.areyouok.cyou/k/)
 built with Solid.js (custom fork in `src/vendor/solid/`), TypeScript 7 (`tsc`),
 Vite 8, SCSS, Vitest, pnpm 11, custom MTProto directly in the browser (no
 third-party API wrappers), IndexedDB/CacheStorage/localStorage, SharedWorker +
